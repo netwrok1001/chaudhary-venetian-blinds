@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #242424;
+  background: #fafaf7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --color-forest: #183d27;
+  --color-forest-deep: #102b1b;
+  --color-cream: #f4f1e7;
+  --color-off-white: #fafaf7;
+  --color-charcoal: #242424;
+  --color-sage: #dce5cb;
+  --color-beige: #e8dfd0;
+  --color-muted: #72766d;
+  --color-border: #e5e5dc;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+  --shadow-soft: 0 16px 42px rgb(26 39 27 / 9%);
+  --radius-small: 4px;
+  --radius-medium: 10px;
+  --radius-large: 18px;
+  --page-gutter: clamp(20px, 5.5vw, 88px);
+  --content-width: 1440px;
+}

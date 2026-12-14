@@ -1,0 +1,9 @@
+.page-intro { padding: 28px var(--page-gutter) 54px; background: var(--color-cream); }
+.page-intro__copy { width: min(100%, var(--content-width)); margin: 0 auto; padding-top: 40px; text-align: center; }
+.page-intro__copy .eyebrow { margin-bottom: 12px; }
+.page-intro h1 { margin: 0; color: var(--color-forest); font: 500 clamp(38px, 6vw, 66px)/1.08 var(--font-display); letter-spacing: -0.04em; }
+.page-intro__description { max-width: 620px; margin: 16px auto 0; color: var(--color-muted); font-size: 14px; }
+@media (max-width: 600px) {
+  .page-intro { padding-bottom: 38px; }
+  .page-intro__copy { padding-top: 29px; }
+}

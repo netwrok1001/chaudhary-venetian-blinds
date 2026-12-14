@@ -1,0 +1,4 @@
+.home-faq-section { padding: 88px var(--page-gutter); background: var(--color-off-white); }
+.home-faq-section__content { width: min(100%, 850px); margin: 0 auto; }
+.home-faq-section__content .text-link { margin-top: 23px; display: inline-flex; }
+@media (max-width: 600px) { .home-faq-section { padding-top: 64px; padding-bottom: 64px; } }

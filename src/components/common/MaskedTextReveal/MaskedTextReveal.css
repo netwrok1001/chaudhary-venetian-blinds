@@ -1,0 +1,11 @@
+.masked-text-reveal {
+  width: 100%;
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.masked-text-reveal__content { width: 100%; display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .masked-text-reveal__content { transform: none !important; }
+}

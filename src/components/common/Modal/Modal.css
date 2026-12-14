@@ -1,0 +1,31 @@
+.modal-backdrop {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: rgb(16 28 19 / 60%);
+}
+.modal {
+  position: relative;
+  width: min(100%, 560px);
+  max-height: min(90vh, 760px);
+  overflow: auto;
+  padding: clamp(26px, 5vw, 48px);
+  background: var(--color-off-white);
+  box-shadow: var(--shadow-soft);
+}
+.modal h2 { margin: 0 40px 22px 0; color: var(--color-forest); font: 500 32px/1.2 var(--font-display); }
+.modal__close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  color: var(--color-forest);
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}

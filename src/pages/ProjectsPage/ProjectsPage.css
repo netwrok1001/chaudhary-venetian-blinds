@@ -1,0 +1,5 @@
+.projects-page__cta { padding: 40px var(--page-gutter); display: flex; justify-content: center; align-items: center; gap: 28px; background: var(--color-forest); }
+.projects-page__cta h2 { margin: 0; color: white; font: 500 30px var(--font-display); }
+@media (max-width: 650px) {
+  .projects-page__cta { flex-direction: column; gap: 18px; text-align: center; }
+}

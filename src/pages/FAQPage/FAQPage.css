@@ -1,0 +1,8 @@
+.faq-page__content { max-width: 850px; padding-top: 65px; padding-bottom: 82px; }
+.faq-page__group { margin-bottom: 42px; }
+.faq-page__group h2 { margin: 0 0 12px; color: var(--color-forest); font: 500 26px/1.2 var(--font-display); }
+.faq-page__contact { margin-top: 54px; padding: 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: var(--color-cream); }
+.faq-page__contact .eyebrow { margin-bottom: 7px; }
+.faq-page__contact h2 { margin: 0; color: var(--color-forest); font: 500 27px var(--font-display); }
+.faq-page__note { margin: 18px 0 0; color: var(--color-muted); font-size: 10px; }
+@media (max-width: 560px) { .faq-page__contact { align-items: flex-start; flex-direction: column; } }

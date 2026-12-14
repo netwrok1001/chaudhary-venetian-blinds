@@ -1,0 +1,17 @@
+.colour-swatch {
+  width: 25px;
+  height: 25px;
+  display: inline-block;
+  flex: 0 0 auto;
+  border: 1px solid rgb(0 0 0 / 14%);
+  border-radius: 50%;
+}
+.colour-swatch.is-compact { width: 19px; height: 19px; }
+.colour-swatch--black { background: #262626; }
+.colour-swatch--white { background: #f8f7f2; }
+.colour-swatch--beige { background: #d8c6a9; }
+.colour-swatch--grey { background: #999b99; }
+.colour-swatch--brown { background: #79543c; }
+.colour-swatch--cream { background: #f2ead8; }
+.colour-swatch--blue { background: #52738c; }
+.colour-swatch--green { background: #58715a; }

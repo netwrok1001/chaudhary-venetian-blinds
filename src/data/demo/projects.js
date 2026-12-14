@@ -1,0 +1,58 @@
+export const projects = [
+  {
+    title: 'Sunlit family lounge',
+    category: 'Residential',
+    style: 'Light-filtering roller blinds',
+    description: 'Illustrative living-room scene suggesting a soft balance of daylight, privacy and a neutral palette.',
+    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Soft layers, natural light',
+    category: 'Residential',
+    style: 'Tailored Roman blinds',
+    description: 'Illustrative bedroom scene with relaxed textures and softly layered natural light.',
+    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'A focused work setting',
+    category: 'Office',
+    style: 'Textured light-control blinds',
+    description: 'Illustrative workspace scene showing a calm, composed window treatment direction.',
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Warmth in every detail',
+    category: 'Office',
+    style: 'Natural wood blinds',
+    description: 'Illustrative office interior with warm-toned finishes and a considered window treatment.',
+    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'A welcoming guest suite',
+    category: 'Hospitality',
+    style: 'Layered Roman blinds',
+    description: 'Illustrative guest-room setting pairing soft fabric textures with a welcoming palette.',
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Quiet comfort for a stay',
+    category: 'Hospitality',
+    style: 'Soft blackout roller blinds',
+    description: 'Illustrative hospitality room showing a more shaded window-treatment concept.',
+    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'A considered shared space',
+    category: 'Commercial',
+    style: 'Vertical blinds',
+    description: 'Illustrative shared interior with a practical, tailored vertical-blind direction.',
+    image: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Light balanced for the day',
+    category: 'Commercial',
+    style: 'Motorized window coverings',
+    description: 'Illustrative commercial interior exploring a motorized window-covering concept.',
+    image: 'https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1200&q=85',
+  },
+]

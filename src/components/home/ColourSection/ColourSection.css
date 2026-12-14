@@ -1,0 +1,7 @@
+.colour-section { padding: 76px var(--page-gutter); background: var(--color-cream); }
+.colour-section__grid { width: min(100%, 1030px); margin: 0 auto; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
+.colour-choice { min-height: 118px; padding: 16px 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 11px; border: 1px solid transparent; border-radius: var(--radius-medium); color: var(--color-charcoal); background: rgb(255 255 255 / 70%); text-decoration: none; font-size: 11px; transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease; }
+.colour-choice:hover { transform: translateY(-3px); border-color: var(--color-sage); box-shadow: var(--shadow-soft); }
+.colour-choice .colour-swatch { width: 37px; height: 37px; }
+@media (max-width: 760px) { .colour-section__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; } }
+@media (max-width: 420px) { .colour-section { padding-top: 58px; padding-bottom: 58px; } }

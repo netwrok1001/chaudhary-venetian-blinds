@@ -1,0 +1,12 @@
+.enquiry-cta { padding: 68px var(--page-gutter); color: white; background: var(--color-forest); }
+.enquiry-cta__content { width: min(100%, 820px); margin: 0 auto; text-align: center; }
+.enquiry-cta .eyebrow { color: var(--color-sage); }
+.enquiry-cta h2 { margin: 0; color: white; font: 500 clamp(35px, 5vw, 58px)/1.1 var(--font-display); letter-spacing: -0.03em; }
+.enquiry-cta__content > p:not(.eyebrow) { margin: 15px auto 25px; color: rgb(255 255 255 / 78%); font-size: 13px; }
+.enquiry-cta__actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+.enquiry-cta__whatsapp { border: 1px solid rgb(255 255 255 / 70%); background: transparent; }
+.enquiry-cta__note { margin-top: 14px; display: inline-block; color: rgb(255 255 255 / 65%); font-size: 9px; }
+@media (max-width: 600px) {
+  .enquiry-cta { padding-top: 52px; padding-bottom: 52px; }
+  .enquiry-cta__actions { align-items: stretch; flex-direction: column; }
+}

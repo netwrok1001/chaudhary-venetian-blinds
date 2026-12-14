@@ -1,0 +1,11 @@
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+.breadcrumbs__item { display: inline-flex; gap: 8px; }
+.breadcrumbs a { text-decoration: none; }
+.breadcrumbs a:hover { color: var(--color-forest); }
+.breadcrumbs__separator { color: #b7b9b0; }

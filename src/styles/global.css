@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+
+.content-wrap { width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width)); margin-right: auto; margin-left: auto; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-charcoal);
+  background: var(--color-off-white);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+::selection { color: white; background: var(--color-forest); }
+
+:focus-visible {
+  outline: 2px solid #6c875d;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
