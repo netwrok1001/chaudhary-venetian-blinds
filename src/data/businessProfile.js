@@ -1,5 +1,5 @@
 export const businessProfile = {
-  brandName: 'Chaudhary Vatican Blinds',
+  brandName: 'Chaudhary Venetian Blinds',
   businessType: 'Premium window blinds and interior window solutions',
   primaryMarket: 'Mumbai, Maharashtra',
   serviceAmbition: 'Pan-India',
