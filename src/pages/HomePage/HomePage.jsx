@@ -7,6 +7,7 @@ import { FAQSection } from '../../components/home/FAQSection/FAQSection.jsx'
 import { FeaturedProductsSection } from '../../components/home/FeaturedProductsSection/FeaturedProductsSection.jsx'
 import { HomeHero } from '../../components/home/HomeHero/HomeHero.jsx'
 import { InstallationSection } from '../../components/home/InstallationSection/InstallationSection.jsx'
+import { OutdoorShadingSection } from '../../components/home/OutdoorShadingSection/OutdoorShadingSection.jsx'
 import { ProcessSection } from '../../components/home/ProcessSection/ProcessSection.jsx'
 import { ProjectsSection } from '../../components/home/ProjectsSection/ProjectsSection.jsx'
 import { ReviewsSection } from '../../components/home/ReviewsSection/ReviewsSection.jsx'
@@ -18,6 +19,7 @@ const homeSections = [
   { key: 'hero', Component: HomeHero },
   { key: 'spaces', Component: SpacesSection },
   { key: 'collection', Component: CollectionSection },
+  { key: 'outdoor-shading', Component: OutdoorShadingSection },
   { key: 'featured-products', Component: FeaturedProductsSection },
   { key: 'about', Component: AboutSection },
   { key: 'consultation', Component: ConsultationBanner },
