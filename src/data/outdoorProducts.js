@@ -1,0 +1,48 @@
+// Replace these clearly labelled placeholders with verified product photography when available.
+export const outdoorProducts = [
+  {
+    id: 'outdoor-awnings',
+    slug: 'awnings',
+    name: 'Awnings',
+    category: 'Outdoor collection',
+    description: 'Flexible outdoor shade solutions for balconies, terraces and outdoor seating areas.',
+    image: '/images/outdoor/awnings.svg',
+    alt: 'Architectural placeholder illustration for outdoor awnings',
+  },
+  {
+    id: 'tensile-awnings',
+    slug: 'tensile-awnings',
+    name: 'Tensile Awnings',
+    category: 'Outdoor collection',
+    description: 'Architectural fabric shading solutions designed to create distinctive covered outdoor spaces.',
+    image: '/images/outdoor/tensile-awnings.svg',
+    alt: 'Architectural placeholder illustration for tensile awnings',
+  },
+  {
+    id: 'outdoor-tents',
+    slug: 'tents',
+    name: 'Tents',
+    category: 'Outdoor collection',
+    description: 'Versatile covered spaces for outdoor events, temporary installations and other suitable applications.',
+    image: '/images/outdoor/tents.svg',
+    alt: 'Architectural placeholder illustration for outdoor tents',
+  },
+  {
+    id: 'outdoor-canopies',
+    slug: 'canopies',
+    name: 'Canopies',
+    category: 'Outdoor collection',
+    description: 'Functional and stylish overhead protection for entrances, walkways and outdoor areas.',
+    image: '/images/outdoor/canopies.svg',
+    alt: 'Architectural placeholder illustration for outdoor canopies',
+  },
+  {
+    id: 'retractable-roofs',
+    slug: 'retractable-roofs',
+    name: 'Retractable Roofs',
+    category: 'Outdoor collection',
+    description: 'Flexible roof systems that allow outdoor spaces to adapt to changing weather and sunlight.',
+    image: '/images/outdoor/retractable-roofs.svg',
+    alt: 'Architectural placeholder illustration for retractable roofs',
+  },
+]

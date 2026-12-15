@@ -8,7 +8,6 @@
   gap: clamp(24px, 4vw, 56px);
 }
 .brand--footer { color: white; }
-.brand--footer .brand__monogram { border-color: rgb(255 255 255 / 55%); }
 .site-footer__brand > p, .site-footer__contact > p { max-width: 300px; margin: 20px 0 0; color: rgb(255 255 255 / 68%); font-size: 12px; }
 .site-footer__links, .site-footer__contact { display: flex; flex-direction: column; align-items: flex-start; }
 .site-footer h2 { margin: 0 0 14px; color: white; font: 500 20px var(--font-display); }

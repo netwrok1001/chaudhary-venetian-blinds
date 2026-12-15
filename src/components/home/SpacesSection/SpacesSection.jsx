@@ -24,14 +24,23 @@ export function SpacesSection() {
       <StaggerContainer className="spaces-section__grid" amount={0.1}>
         {spaces.map((space, index) => (
           <StaggerItem className="spaces-section__item" key={space.slug}>
-            <Link className="space-card" to={`/shop?space=${space.slug}`}>
-              <ImageReveal as="span" className="space-card__image" trigger="parent" variants={imageReveal} delay={(index % 4) * 0.04}>
-                <img src={space.image} alt={`${space.name} interior inspiration`} loading="lazy" />
-              </ImageReveal>
-              <span className="space-card__shade" aria-hidden="true" />
-              <RevealText as="span" className="space-card__name" trigger="parent" delay={0.12}>{space.name}</RevealText>
-              <ArrowUpRight className="space-card__arrow" size={18} aria-hidden="true" />
-            </Link>
+            {space.href
+              ? <a className="space-card" href={space.href}>
+                  <ImageReveal as="span" className="space-card__image" trigger="parent" variants={imageReveal} delay={(index % 4) * 0.04}>
+                    <img src={space.image} alt={`${space.name} interior inspiration`} loading="lazy" />
+                  </ImageReveal>
+                  <span className="space-card__shade" aria-hidden="true" />
+                  <RevealText as="span" className="space-card__name" trigger="parent" delay={0.12}>{space.name}</RevealText>
+                  <ArrowUpRight className="space-card__arrow" size={18} aria-hidden="true" />
+                </a>
+              : <Link className="space-card" to={`/shop?space=${space.slug}`}>
+                  <ImageReveal as="span" className="space-card__image" trigger="parent" variants={imageReveal} delay={(index % 4) * 0.04}>
+                    <img src={space.image} alt={`${space.name} interior inspiration`} loading="lazy" />
+                  </ImageReveal>
+                  <span className="space-card__shade" aria-hidden="true" />
+                  <RevealText as="span" className="space-card__name" trigger="parent" delay={0.12}>{space.name}</RevealText>
+                  <ArrowUpRight className="space-card__arrow" size={18} aria-hidden="true" />
+                </Link>}
           </StaggerItem>
         ))}
       </StaggerContainer>

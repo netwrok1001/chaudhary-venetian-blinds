@@ -1,0 +1,30 @@
+.outdoor-shading-section { position: relative; scroll-margin-top: 84px; overflow: hidden; padding: 90px 0; background: var(--color-cream); }
+.outdoor-shading-section > .section-heading { padding: 0 var(--page-gutter); }
+.outdoor-shading-section__controls { width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width)); margin: 30px auto 18px; display: flex; justify-content: flex-end; gap: 8px; }
+.outdoor-shading-section__arrow { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid rgb(24 61 39 / 25%); border-radius: 50%; color: var(--color-forest); background: transparent; cursor: pointer; transition: color 180ms ease, background-color 180ms ease, transform 180ms ease; }
+.outdoor-shading-section__arrow:hover { color: white; background: var(--color-forest); transform: translateY(-2px); }
+.outdoor-shading-section__viewport { overflow-x: auto; overscroll-behavior-x: contain; scroll-behavior: smooth; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--color-forest) transparent; }
+.outdoor-shading-section__track { width: min(var(--content-width), calc(100% - var(--page-gutter))); margin-left: var(--page-gutter); padding-right: var(--page-gutter); display: grid; grid-auto-flow: column; grid-auto-columns: minmax(300px, 31.2%); gap: 22px; }
+.outdoor-product-card { min-width: 0; overflow: hidden; scroll-snap-align: start; border: 1px solid rgb(24 61 39 / 12%); background: var(--color-off-white); }
+.outdoor-product-card__image-wrap { position: relative; overflow: hidden; aspect-ratio: 1.38 / 1; background: var(--color-sage); }
+.outdoor-product-card__image-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 420ms ease; }
+.outdoor-product-card:hover .outdoor-product-card__image-wrap img { transform: scale(1.04); }
+.outdoor-product-card__placeholder-note { position: absolute; right: 12px; bottom: 10px; padding: 4px 7px; color: var(--color-forest); background: rgb(250 250 247 / 84%); font-size: 8px; letter-spacing: .1em; text-transform: uppercase; }
+.outdoor-product-card__details { padding: 20px 20px 22px; }
+.outdoor-product-card__category { margin: 0 0 7px; color: var(--color-muted); font-size: 9px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.outdoor-product-card h3 { margin: 0; color: var(--color-forest); font: 500 clamp(21px, 2.1vw, 28px)/1.2 var(--font-display); }
+.outdoor-product-card__details > p:not(.outdoor-product-card__category) { min-height: 55px; margin: 10px 0 19px; color: var(--color-muted); font-size: 12px; line-height: 1.6; }
+.outdoor-product-card__enquire { min-height: 40px; padding: 9px 12px; font-size: 10px; }
+.outdoor-product-card__enquire svg { display: none; }
+@media (max-width: 900px) { .outdoor-shading-section__track { grid-auto-columns: minmax(300px, 46%); } }
+@media (max-width: 650px) {
+  .outdoor-shading-section { padding: 65px 0; }
+  .outdoor-shading-section__controls { display: none; }
+  .outdoor-shading-section__track { width: calc(100% - var(--page-gutter)); grid-auto-columns: 86%; gap: 14px; }
+  .outdoor-product-card__details { padding: 16px; }
+  .outdoor-product-card__details > p:not(.outdoor-product-card__category) { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .outdoor-shading-section__viewport { scroll-behavior: auto; }
+  .outdoor-product-card__image-wrap img { transition: none; }
+}

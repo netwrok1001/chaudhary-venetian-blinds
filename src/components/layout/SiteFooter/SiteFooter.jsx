@@ -6,6 +6,7 @@ import { useLocale } from '../../../hooks/useLocale.js'
 import { Button } from '../../common/Button/Button.jsx'
 import { LanguageSwitcher } from '../../common/LanguageSwitcher/LanguageSwitcher.jsx'
 import { WhatsAppLink } from '../../common/WhatsAppLink/WhatsAppLink.jsx'
+import logo from '../../../assets/chaudhry-venetian-blinds-logo-90x90.png'
 import './SiteFooter.css'
 
 const currentYear = new Date().getFullYear()
@@ -18,7 +19,7 @@ export function SiteFooter() {
       <div className="site-footer__main">
         <div className="site-footer__brand">
           <Link className="brand brand--footer" to="/">
-            <span className="brand__monogram" aria-hidden="true">CV</span>
+            <img className="brand__logo" src={logo} alt="Chaudhary Vatican Blinds logo" width="38" height="38" />
             <span className="brand__name">CHAUDHARY <span>VATICAN BLINDS</span></span>
           </Link>
           <p>Premium window blinds and considered solutions for homes and businesses.</p>
