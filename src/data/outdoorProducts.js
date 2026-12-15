@@ -10,9 +10,9 @@ export const outdoorProducts = [
     alt: 'Architectural placeholder illustration for outdoor awnings',
   },
   {
-    id: 'tensile-awnings',
-    slug: 'tensile-awnings',
-    name: 'Tensile Awnings',
+    id: 'Tentatile awnings',
+    slug: 'Tentatile awnings',
+    name: 'Tentatile awnings',
     category: 'Outdoor collection',
     description: 'Architectural fabric shading solutions designed to create distinctive covered outdoor spaces.',
     image: '/images/outdoor/tensile-awnings.svg',
