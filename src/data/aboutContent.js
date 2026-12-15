@@ -18,4 +18,66 @@ export const aboutContent = {
   ],
   quality: 'Materials and finishes should be reviewed for the needs of each space. Product details shown on this site are examples until confirmed by the business.',
   market: 'Mumbai, Maharashtra is the primary market identified in the project brief. Enquiries from other locations can be discussed, subject to confirmed service availability.',
+  factsheet: [
+    {
+      title: 'Basic information',
+      items: [
+        { label: 'Nature of business', value: 'Manufacturer' },
+        { label: 'Additional business', value: 'Factory / Manufacturing' },
+        { label: 'Company CEO', value: 'Baldev Kumar Chaudhry' },
+        { label: 'Key customers', value: 'TATA' },
+        { label: 'Registered address', value: 'Acharya Industrial Estate, Wadavli Village, Chembur, Mumbai- 400074, Maharashtra, India' },
+        { label: 'Industry', value: 'Manufacturing & Trading of Awnings & Glass Blinds' },
+        { label: 'Total number of employees', value: '11 to 25 People' },
+        { label: 'GST registration date', value: '01-07-2017' },
+        { label: 'Legal status of firm', value: 'Proprietorship' },
+        { label: 'Proprietor name', value: 'Mr. Baldev Chaudhary' },
+        { label: 'Annual turnover', value: '40 L - 1.5 Cr' },
+        { label: 'GST partner name', value: 'Baldev Chandrabhan Chaudhry' },
+      ],
+    },
+    {
+      title: 'Infrastructure',
+      items: [
+        { label: 'Location type', value: 'URBAN' },
+        { label: 'Building infrastructure', value: 'Permanent' },
+        { label: 'Size of premises', value: '2000 Square feet' },
+      ],
+    },
+    {
+      title: 'Company USP',
+      items: [
+        { label: 'Primary competitive advantage', value: 'Good Financial Position · TQM · Large Product Line · Large Production Capacity · Provide Customized Solutions' },
+        { label: 'Quality measures / testing facilities', value: 'Yes' },
+      ],
+    },
+    {
+      title: 'Statutory profile',
+      items: [
+        { label: 'Import Export Code (IEC)', value: '0397075278' },
+        { label: 'Banker', value: 'Punjab National Bank' },
+        { label: 'GST No.', value: '27AACPC1087H1Z0' },
+      ],
+    },
+    {
+      title: 'Packaging, payment and shipment details',
+      items: [
+        { label: 'Customized packaging', value: 'Yes' },
+        { label: 'Payment mode', value: 'Cash · Cheque · DD' },
+        { label: 'Shipment mode', value: 'By Road' },
+      ],
+    },
+  ],
+  infrastructure: {
+    eyebrow: 'Our infrastructure',
+    title: 'A considered setup for precise work.',
+    description: 'Our facilities are organised to support a clear journey from design and manufacturing through quality checking, warehousing and administration.',
+    areas: ['Manufacturing', 'Quality testing', 'Designing', 'Warehousing', 'Sales and marketing'],
+  },
+  team: {
+    eyebrow: 'Our team',
+    title: 'Experience that works together.',
+    description: 'A skilled, collaborative team supports product development, quality, fulfilment and client communication across every enquiry.',
+    roles: ['Engineers', 'Technicians', 'Quality personnel', 'Production managers', 'Warehousing professionals', 'Sales and marketing executives'],
+  },
 }
