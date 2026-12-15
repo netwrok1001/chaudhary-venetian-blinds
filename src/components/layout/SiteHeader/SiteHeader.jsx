@@ -8,6 +8,7 @@ import { useLocale } from '../../../hooks/useLocale.js'
 import { motionDurations } from '../../../utils/motionVariants.js'
 import { Button } from '../../common/Button/Button.jsx'
 import { ShopMenu } from '../ShopMenu/ShopMenu.jsx'
+import logo from '../../../assets/chaudhry-venetian-blinds-logo-90x90.png'
 import './SiteHeader.css'
 
 export function SiteHeader() {
@@ -77,9 +78,9 @@ export function SiteHeader() {
     <>
       <div className="announcement-bar">{t('announcement')}</div>
       <header className={`site-header${isScrolled ? ' is-scrolled' : ''}`}>
-        <Link className="brand" to="/" aria-label="Chaudhary Vatican Blinds home">
-          <span className="brand__monogram" aria-hidden="true">CV</span>
-          <span className="brand__name">CHAUDHARY <span>VATICAN BLINDS</span></span>
+        <Link className="brand" to="/" aria-label="Chaudhary Venetian Blinds home">
+          <img className="brand__logo" src={logo} alt="" width="38" height="38" />
+          <span className="brand__name">CHAUDHARY <span>VENETIAN BLINDS</span></span>
         </Link>
         <button
           ref={menuButtonRef}
