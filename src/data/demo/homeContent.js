@@ -35,9 +35,10 @@ export const spaces = [
     image: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=900&q=85',
   },
   {
-    slug: 'outdoor',
-    name: 'Outdoor Blinds',
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85',
+    slug: 'outdoor-shading',
+    name: 'Outdoor Shading',
+    href: '#outdoor-shading',
+    image: '/images/outdoor/awnings.svg',
   },
 ]
 

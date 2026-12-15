@@ -19,7 +19,7 @@ export function OutdoorShadingSection() {
   }
 
   return (
-    <section className="outdoor-shading-section" aria-label="Outdoor shading and weather protection">
+    <section id="outdoor-shading" className="outdoor-shading-section" aria-label="Outdoor shading and weather protection">
       <Reveal>
         <SectionHeading
           animated

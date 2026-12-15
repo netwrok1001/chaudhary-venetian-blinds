@@ -1,4 +1,4 @@
-.outdoor-shading-section { position: relative; overflow: hidden; padding: 90px 0; background: var(--color-cream); }
+.outdoor-shading-section { position: relative; scroll-margin-top: 84px; overflow: hidden; padding: 90px 0; background: var(--color-cream); }
 .outdoor-shading-section > .section-heading { padding: 0 var(--page-gutter); }
 .outdoor-shading-section__controls { width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width)); margin: 30px auto 18px; display: flex; justify-content: flex-end; gap: 8px; }
 .outdoor-shading-section__arrow { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid rgb(24 61 39 / 25%); border-radius: 50%; color: var(--color-forest); background: transparent; cursor: pointer; transition: color 180ms ease, background-color 180ms ease, transform 180ms ease; }
